@@ -15,7 +15,7 @@
       if (m) return m[1];
       var v = localStorage.getItem(KEY);
       return v === 'light' || v === 'dark' ? v : null;
-    } catch (e) {
+    } catch {
       return null;
     }
   }
@@ -42,11 +42,19 @@
     apply(t);
     try {
       localStorage.setItem(KEY, t);
-    } catch (e) {}
+    } catch {
+      /* โหมดส่วนตัว / ปิด storage — จำได้เฉพาะหน้านี้ */
+    }
     var h = location.hostname;
     if (h === ROOT || h.slice(-(ROOT.length + 1)) === '.' + ROOT) {
       document.cookie =
-        KEY + '=' + t + '; Domain=.' + ROOT + '; Path=/; Max-Age=31536000; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
+        KEY +
+        '=' +
+        t +
+        '; Domain=.' +
+        ROOT +
+        '; Path=/; Max-Age=31536000; SameSite=Lax' +
+        (location.protocol === 'https:' ? '; Secure' : '');
     }
   }
 
