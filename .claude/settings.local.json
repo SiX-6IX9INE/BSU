@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -l index.php)",
+      "Bash(/c/xampp/php/php.exe -l index.php)",
+      "Bash(SCRIPT_NAME=/BSU/index.php /c/xampp/php/php.exe -r '$_SERVER[\"SCRIPT_NAME\"]=\"/BSU/index.php\"; ob_start\\(\\); include \"index.php\"; $o=ob_get_clean\\(\\); preg_match_all\\(\"/href=\\\\\"\\([^\\\\\"]+\\)\\\\\"|class=\\\\\"name\\\\\">\\([^<]+\\)</\", $o, $m\\); print_r\\(array_filter\\($m[1]\\)\\); print_r\\(array_filter\\($m[2]\\)\\);')",
+      "Bash(/c/xampp/php/php.exe -r '$_SERVER[\"HTTP_HOST\"]=\"6ix9ine.dev\"; $_SERVER[\"HTTPS\"]=\"on\"; require \"app/config.php\"; echo \"BASE_URL=\".BASE_URL.\"\\\\n\"; require \"app/helpers.php\"; echo \"asset=\".asset\\(\"css/app.css\"\\).\"\\\\n\";')",
+      "Bash(SCRIPT_NAME=/BSU/index.php /c/xampp/php/php.exe -r '$_SERVER[\"SCRIPT_NAME\"]=\"/BSU/index.php\"; ob_start\\(\\); include \"index.php\"; $o=ob_get_clean\\(\\); echo \"len=\".strlen\\($o\\).\"\\\\n\"; preg_match_all\\(\"/href=\\\\\"\\([^\\\\\"]+\\)\\\\\"/\",$o,$m\\); print_r\\($m[1]\\); echo \\(strpos\\($o,\"cir_theme\"\\)!==false?\"theme-js OK\\\\n\":\"MISSING\\\\n\"\\);')",
+      "Bash(SCRIPT_NAME=/BSU/index.php /c/xampp/php/php.exe -r '$_SERVER[\"SCRIPT_NAME\"]=\"/BSU/index.php\"; ob_start\\(\\); include \"index.php\"; $o=ob_get_clean\\(\\); preg_match_all\\(\"/href=\\\\\"\\([^\\\\\"]+\\)\\\\\"/\",$o,$m\\); print_r\\(array_values\\(array_filter\\($m[1],fn\\($h\\)=>strpos\\($h,\"ITD\"\\)!==false\\)\\)\\); echo \\(strpos\\($o,\"cir_theme\"\\)!==false?\"theme-js OK\\\\n\":\"MISSING\\\\n\"\\);')"
+    ]
+  }
+}
